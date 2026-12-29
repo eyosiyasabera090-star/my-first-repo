@@ -1,5 +1,5 @@
-function sayhello(name) {
-    console.log("hello" + name);
+function sayHello(name) {
+    console.log("Hello, " + name);
 }
 
-sayhello("Student");
+sayHello("Student");
