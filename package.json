@@ -1,0 +1,26 @@
+{
+  "name": "my-first-repo",
+  "version": "1.0.0",
+  "description": "This is my first individual Git and GitHub project. ## About This Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyosiyasabera090-star/my-first-repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eyosiyasabera090-star/my-first-repo/issues"
+  },
+  "homepage": "https://github.com/eyosiyasabera090-star/my-first-repo#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
